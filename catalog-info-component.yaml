@@ -8,6 +8,7 @@ metadata:
     - camp-sre
     - data-internal-use-only
     - users-internal
+    - asset-criticality-low
   annotations:
     github.com/project-slug: cultureamp/example-go-buildkite-plugin
     github.com/team-slug: cultureamp/sre-enablement
