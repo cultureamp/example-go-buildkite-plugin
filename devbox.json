@@ -3,7 +3,7 @@
   "packages": [
     "go@1.27.4",
     "golangci-lint@2.16.0",
-    "prek@0.5.11",
+    "prek@0.6.1",
     "trufflehog@3.100.0"
   ],
   "shell": {
