@@ -119,41 +119,41 @@
         }
       }
     },
-    "trufflehog@3.100.0": {
-      "last_modified": "2026-11-23T13:34:36Z",
-      "resolved": "github:NixOS/nixpkgs/332be32d7d0c4a8958a51915e145e99171b16107#trufflehog",
+    "trufflehog@3.100.1": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#trufflehog",
       "source": "devbox-search",
-      "version": "3.100.0",
+      "version": "3.100.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lmkqwgvl40nz19ap8gnz7j0ryq3f8hkk-trufflehog-3.100.0",
+              "path": "/nix/store/cv0nag8nksy0vphjgppwz3asjd9wflfz-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/lmkqwgvl40nz19ap8gnz7j0ryq3f8hkk-trufflehog-3.100.0"
+          "store_path": "/nix/store/cv0nag8nksy0vphjgppwz3asjd9wflfz-trufflehog-3.100.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/wrzc768s406q14dzsrby1hp4zd9w1vvw-trufflehog-3.100.0",
+              "path": "/nix/store/w2gmy0q3px7ha6afzisjm4iw1sfi4sac-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/wrzc768s406q14dzsrby1hp4zd9w1vvw-trufflehog-3.100.0"
+          "store_path": "/nix/store/w2gmy0q3px7ha6afzisjm4iw1sfi4sac-trufflehog-3.100.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/rhvq5yymb9k4xc3s2mlbpkj0dsfgdryz-trufflehog-3.100.0",
+              "path": "/nix/store/bc35mpa4kf6gxnnpbvg0xa6dml2qgm1p-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/rhvq5yymb9k4xc3s2mlbpkj0dsfgdryz-trufflehog-3.100.0"
+          "store_path": "/nix/store/bc35mpa4kf6gxnnpbvg0xa6dml2qgm1p-trufflehog-3.100.1"
         }
       }
     }
