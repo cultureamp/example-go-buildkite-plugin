@@ -119,41 +119,41 @@
         }
       }
     },
-    "trufflehog@3.100.1": {
-      "last_modified": "2026-12-17T07:46:21Z",
-      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#trufflehog",
+    "trufflehog@3.100.2": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#trufflehog",
       "source": "devbox-search",
-      "version": "3.100.1",
+      "version": "3.100.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cv0nag8nksy0vphjgppwz3asjd9wflfz-trufflehog-3.100.1",
+              "path": "/nix/store/452g8i4xaw9rf4zpxxbpihk20ax0c2w4-trufflehog-3.100.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cv0nag8nksy0vphjgppwz3asjd9wflfz-trufflehog-3.100.1"
+          "store_path": "/nix/store/452g8i4xaw9rf4zpxxbpihk20ax0c2w4-trufflehog-3.100.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/w2gmy0q3px7ha6afzisjm4iw1sfi4sac-trufflehog-3.100.1",
+              "path": "/nix/store/p7v8lig37s505vr3vjks5l4xmid1cfq0-trufflehog-3.100.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/w2gmy0q3px7ha6afzisjm4iw1sfi4sac-trufflehog-3.100.1"
+          "store_path": "/nix/store/p7v8lig37s505vr3vjks5l4xmid1cfq0-trufflehog-3.100.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bc35mpa4kf6gxnnpbvg0xa6dml2qgm1p-trufflehog-3.100.1",
+              "path": "/nix/store/8vl9r45fwh8wsl3j824cabi7d1ls6izq-trufflehog-3.100.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bc35mpa4kf6gxnnpbvg0xa6dml2qgm1p-trufflehog-3.100.1"
+          "store_path": "/nix/store/8vl9r45fwh8wsl3j824cabi7d1ls6izq-trufflehog-3.100.2"
         }
       }
     }
